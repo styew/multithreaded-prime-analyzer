@@ -1,0 +1,30 @@
+v1-basic-threading
+---Explanation
+
+This code will receive two parameters:
+<Last number of a numerical sequence from 0-N>
+<Number of multitasking operations>
+
+The code's objective is to divide this numerical sequence into multiple threads and speed up the program.
+
+It will return the execution time, the first 20 prime numbers, the last 20 prime numbers, and the total number of
+threads found.
+
+---Components
+
+Organization of numerical sequences for each thread.
+Calculation of prime numbers.
+Simultaneous and parallel tasks.
+Display visualization.
+
+--- How to start the code
+
+- Java 8+ (JDK)
+- Recommended IDE: IntelliJ IDEA or Eclipse
+- Junit 4- 4.13.1
+- Jupiter 5 - 5.14.1
+
+Run - java -cp bin Main <maxNumber> <numThreads>
+
+
+

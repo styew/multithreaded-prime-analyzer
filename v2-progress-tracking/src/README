@@ -1,0 +1,28 @@
+v2-progress-tracking
+---Explanation
+
+This code is an extension of the first code. It has a slight improvement in
+visualizing how much is left to finish the code as a percentage.
+
+---Components
+
+Organization of numerical sequences for each thread.
+Calculation of prime numbers.
+Simultaneous and parallel tasks.
+Thread process counter.
+Display visualization.
+
+
+--- How to start the code
+
+- Java 8+ (JDK)
+- Recommended IDE: IntelliJ IDEA or Eclipse
+- Junit 4- 4.13.1
+- Jupiter 5 - 5.14.1
+
+Depending on the computer, it may vary.
+In my case, to effectively view the program, I used these attributes:
+java 10000 6
+
+The program will show the execution time, the first 20 and last 20 results, as well as the number of prime numbers found.
+
